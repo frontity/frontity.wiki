@@ -6,3 +6,4 @@ Tests are an important part of the project. There are two types of tests for Fro
 - **UI Tests (Ent-To-End Tests)**: They test Frontity packages have the behaviour they're supossed to have
 
 
+
