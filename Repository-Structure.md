@@ -1,6 +1,13 @@
 ## Structure of the `frontity` repository
 
-The [official repository of Frontity](https://github.com/frontity/frontity) is a monorepo multipackage. This means it contains several NPM packages that can be published individually but managed as a group
+The [official repository of Frontity](https://github.com/frontity/frontity) is a monorepo multipackage (managed with [`lerna`](https://github.com/lerna/lerna)). This means it contains several NPM packages that can be published individually but managed as a group.
+
+The most relevant folder of this repository is **the `packages` folder that contains all Frontity packages**.
+
+The `projects` folder contains a set of projects created for development purposes usually used to test the packages.
+
+The `e2e` folder contains the End-To-End Tests (UI Tests) that start both a Frontity server and a WordPress server, along with a browser to test the behaviour of packages in real Frontity projects.
+
 
 ## The `packages` folder
 
@@ -48,3 +55,8 @@ Those _packages with features that are most practical for Frontity projects_ are
 -  ![](https://img.shields.io/badge/COLLECTION-F4E285.svg) for [Collection packages](https://api.frontity.org/frontity-packages/collections-packages)
 -  ![](https://img.shields.io/badge/CORE-black.svg) for [Core packages](https://api.frontity.org/frontity-packages/core-package)
 
+## The `projects` folder
+
+The [official repository of Frontity](https://github.com/frontity/frontity) is a monorepo multipackage managed by [lerna](https://github.com/lerna/lerna)
+
+This means 
