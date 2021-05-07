@@ -1,3 +1,7 @@
 Frontity is a [Monorepo Multipackage](Monorepo-Multipackage) containing all the [packages](Repository-Structure#the-packages-folder) that are involved in the creation of Frontity projects
 
 If you want to contribute to the project, the docs in this WIKI will help you to understand the [Structure of the Repository](Repository-Structure) and how the [Testing code](Tests) is organized and implemented
+
+- [Monorepo Multipackage](Monorepo-Multipackage)
+- [Repository Structure](Repository-Structure)
+- [Tests](Tests)
