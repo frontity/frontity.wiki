@@ -107,7 +107,7 @@ The [official repository of Frontity](https://github.com/frontity/frontity) is a
 
 The bootstraping process of this monorepo multipackage allows you install the dependencies the packages and projects in the repo and symlink these packages that are dependencies of each other.
 
-That's why the projects under this `projects` folder allows to test the packages of the repo (local changes in any of the packages used by these projects will be reflected in these projects). 
+That's why the projects under this `projects` folder is a good way to test the packages of the repo (local changes in any of the packages used by these projects will be reflected in them). 
 
 | Path   | Description |
 | ------ | -------------- |
