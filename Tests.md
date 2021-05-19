@@ -1,5 +1,3 @@
-# Tests
-
 Tests are an important part of the Frontity project. There are two types of tests for Frontity Code:
 
 - **Unit Tests**: They test the methods, functions and classes in the Frontity API do what they're supossed to do 
@@ -64,3 +62,26 @@ Time:        20.897 s
 ...
 ```
 
+The testing framework used for the Unit Tests in Frontity is [Jest](https://jestjs.io/) and it uses the configuration provided at [`jest.config.js`](https://github.com/frontity/frontity/blob/dev/jest.config.js)
+
+As part of the Unit Testings execution there's a coverage analysis report generated that shows the percentage of lines and functions that are "covered" (tested) with the Unit Tests
+
+```
+@frontity/connect: PASS src/__tests__/create-store.tests.js (27.783 s)
+@frontity/connect: -----------------|---------|----------|---------|---------|-------------------
+@frontity/connect: File             | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s
+@frontity/connect: -----------------|---------|----------|---------|---------|-------------------
+@frontity/connect: All files        |    81.9 |    81.43 |   74.19 |   82.52 |
+@frontity/connect:  connect.js      |   75.41 |    78.38 |   57.14 |   75.86 | 152,177-208,224
+@frontity/connect:  create-store.js |   89.09 |    84.85 |   88.24 |   91.11 | 17-19,101
+@frontity/connect:  index.d.ts      |       0 |        0 |       0 |       0 |
+@frontity/connect:  index.js        |       0 |        0 |       0 |       0 |
+@frontity/connect: -----------------|---------|----------|---------|---------|-------------------
+@frontity/connect: Test Suites: 3 passed, 3 total
+@frontity/connect: Tests:       39 passed, 39 total
+@frontity/connect: Snapshots:   21 passed, 21 total
+@frontity/connect: Time:        32.904 s
+@frontity/connect: Ran all test suites.
+```
+
+This coverage report is displayed 

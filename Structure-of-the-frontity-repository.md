@@ -1,5 +1,3 @@
-## Structure of the `frontity` repository
-
 The [official repository of Frontity](https://github.com/frontity/frontity) is a monorepo multipackage (managed with [`lerna`](https://github.com/lerna/lerna)). This means it contains several NPM packages that can be published individually but managed as a group.
 
 ```
@@ -105,7 +103,7 @@ Those _packages with features that are most practical for Frontity projects_ are
 
 The [official repository of Frontity](https://github.com/frontity/frontity) is a monorepo multipackage managed by [lerna](https://github.com/lerna/lerna)
 
-The bootstraping process of this monorepo multipackage allows you install the dependencies the packages and projects in the repo and symlink these packages that are dependencies of each other.
+[The bootstraping process of this monorepo multipackage](https://github.com/frontity/frontity/wiki/Monorepo-Multipackage#bootstrapping-the-monorepo-multipackage) allows you install the dependencies the packages and projects in the repo and symlink these packages that are dependencies of each other.
 
 That's why the projects under this `projects` folder is a good way to test the packages of the repo (local changes in any of the packages used by these projects will be reflected in them). 
 
@@ -114,15 +112,3 @@ That's why the projects under this `projects` folder is a good way to test the p
 | [`/projects/mars-theme-ts`](https://github.com/frontity/frontity/tree/dev/projects/mars-theme-ts) | A simple Frontity project using mars-theme and a TypeScript frontity settings for testing purposes |
 | [`/projects/mars-theme`](https://github.com/frontity/frontity/tree/dev/projects/mars-theme) | A simple Frontity project using mars-theme for testing purposes |
 | [`/projects/twentytwenty-theme`](https://github.com/frontity/frontity/tree/dev/projects/twentytwenty-theme) | A simple Frontity project using twentytwenty-theme for testing purposes |
-
-
-## Some relevant files
-
-### `tsconfig.json`
-
-Frontity is a Typescript project. This [`tsconfig.json`](https://www.typescriptlang.org/docs/handbook/tsconfig-json.html) file specifies the root files and the compiler options required to compile the project.
-
-### `lerna.json`
-
-Frontity is a Monorepo Multipackage managed with [`lerna`](https://github.com/lerna/lerna). This [`lerna.json`](https://github.com/lerna/lerna#lernajson) file specifies the packages that should be considered as part of the Monorepo Multipackage and some other settings 
-
