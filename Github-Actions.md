@@ -5,7 +5,16 @@
 
 They can be trigered at different points (whenever a PR is opened, every hour, ...) and they can run different workflows to do things like: run tests, check coverage, check the performance of a site, etc...
 
-In Frontity, the following Github Actions are defined in the folder `.github/workflows`:
+In Frontity, there are Github Actions triggered mostly when:
+- A PR is created or updated
+- A merge is done on `dev` branch
+- A merge is done on `master` branch
+
+[![](https://frontity.org/wp-content/uploads/2021/05/GitHub-Actions.diagram.png)](https://excalidraw.com/#json=5063205269274624,0_pq8skO5I2TJqqCO9g00A)
+
+
+
+In this repository, the following Github Actions are defined in the folder `.github/workflows`:
 
 | Name                         | File                                                                                                             | What it does                                                                                                                                               | When is trigerred                           |
 |------------------------------|------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------|
@@ -22,5 +31,3 @@ In Frontity, the following Github Actions are defined in the folder `.github/wor
 | BrowserStack Selenium Proxy  | [`selenium-proxy.yml`](https://github.com/frontity/frontity/blob/dev/.github/workflows/selenium-proxy.yml)       | Run the E2E Selenium tests in the [BrowserStack](https://browserstack.com/) cloud using old browsers that support Proxy but not modules.                   | When code is merged to `dev`                |
 | BrowserStack Selenium SSR    | [`selenium-ssr.yml`](https://github.com/frontity/frontity/blob/dev/.github/workflows/selenium-ssr.yml)           | Run the E2E Selenium tests in the [BrowserStack](https://browserstack.com/) cloud using old browsers that don't support Proxy nor modules.                 | When code is merged to `dev`                |
 | unit tests                   | [`unit-tests.yml`](https://github.com/frontity/frontity/blob/dev/.github/workflows/unit-tests.yml)               | Run all the Unit Tests.                                                                                                                                    | When a PR is opened or updated              |
-
-Run the E2E Selenium tests in the [BrowserStack](https://browserstack.com/) cloud using old browsers that support Proxy.
