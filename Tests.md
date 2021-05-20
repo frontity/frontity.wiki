@@ -1,7 +1,8 @@
 Tests are an important part of the Frontity project. There are two types of tests for Frontity Code:
 
-- **Unit Tests**: They test the methods, functions and classes in the Frontity API do what they're supossed to do 
-- **UI Tests (Ent-To-End Tests)**: They test Frontity packages have the behaviour they're supossed to have in the browser
+- **Unit Tests**: They test the methods, functions, and classes in the Frontity API.
+- **UI End-To-End Tests**: They test that Frontity packages have the correct behavior in the browser.
+- **CLI End-To-End Tests**: They test that the Frontity CLI has the correct behavior.
 
 ## Unit Tests
 
@@ -62,9 +63,9 @@ Time:        20.897 s
 ...
 ```
 
-The testing framework used for the Unit Tests in Frontity is [Jest](https://jestjs.io/) and it uses the configuration provided at [`jest.config.js`](https://github.com/frontity/frontity/blob/dev/jest.config.js)
+The testing framework used for the Unit Tests in Frontity is [Jest](https://jestjs.io/) and it uses the configuration provided at [`jest.config.js`](https://github.com/frontity/frontity/blob/dev/jest.config.js).
 
-As part of the Unit Testings execution there's a coverage analysis report generated that shows the percentage of lines and functions that are "covered" (tested) with the Unit Tests
+As part of the Unit Testings execution there's a coverage analysis report generated that shows the percentage of lines and functions that are "covered" (tested) with the Unit Tests.
 
 ```
 @frontity/connect: PASS src/__tests__/create-store.tests.js (27.783 s)
