@@ -101,11 +101,11 @@ Those _packages with features that are most practical for Frontity projects_ are
 
 ## The `projects` folder
 
-The [official repository of Frontity](https://github.com/frontity/frontity) is a monorepo multipackage managed by [lerna](https://github.com/lerna/lerna)
+The [official repository of Frontity](https://github.com/frontity/frontity) is a monorepo multipackage managed by [lerna](https://github.com/lerna/lerna).
 
-[The bootstraping process of this monorepo multipackage](https://github.com/frontity/frontity/wiki/Monorepo-Multipackage#bootstrapping-the-monorepo-multipackage) allows you install the dependencies the packages and projects in the repo and symlink these packages that are dependencies of each other.
+[The bootstrapping process of this monorepo multipackage](https://github.com/frontity/frontity/wiki/Monorepo-Multipackage#bootstrapping-the-monorepo-multipackage) allows you to install the dependencies the packages and projects in the repo and symlink these packages that are dependencies of each other.
 
-That's why the projects under this `projects` folder is a good way to test the packages of the repo (local changes in any of the packages used by these projects will be reflected in them). 
+That's why the projects under the `projects` folder are a good way to test the packages of the repo (local changes in any of the packages used by these projects will be reflected in them). 
 
 | Path   | Description |
 | ------ | -------------- |
