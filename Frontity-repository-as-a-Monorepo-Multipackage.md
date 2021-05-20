@@ -18,7 +18,7 @@ This process means:
 - You don't need to do `npm install` individually on any of the inside folders. *The installation of dependencies in all packages of the repo are handled _globally_ by the `npm install` done from the root of `frontity`*.
 - The dependencies are installed in a way that are linked to the proper portion of code in the repo. This means that _local changes in the code of a package will be reflected in the project using that package_.
 
-So after this process **you can use [any project in the `projects` folder](https://github.com/frontity/frontity/wiki/Repository-Structure#the-projects-folder) to check the behaviour of a package (of the [`packages` folder](https://github.com/frontity/frontity/wiki/Repository-Structure#the-packages-folder)) used in the project**, because they will use the linked version of each dependency. If the package you want to check is not a dependency of the example project _you'll have to add it_ to be able to properly check it.
+After the `npm install`, **you can use [any project in the `projects` folder](https://github.com/frontity/frontity/wiki/Repository-Structure#the-projects-folder) to check the behaviour of a package (of the [`packages` folder](https://github.com/frontity/frontity/wiki/Repository-Structure#the-packages-folder)) used in the project**, because they will use the linked version of each dependency. If the package you want to check is not a dependency of the example project _you'll have to add it_ to be able to properly check it.
 
 
 
