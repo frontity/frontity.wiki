@@ -11,7 +11,6 @@ In Frontity, the following Github Actions are defined in the folder `.github/wor
 Name | File | What it does | When is trigerred 
 ---------|----------|---------|---------
 cli e2e | [`cli-e2e.yml`](https://github.com/frontity/frontity/blob/dev/.github/workflows/cli-e2e.yml) | Run e2e tests for the CLI | Whenever a PR is opened or updated
-Comment run | [`comment-run.yml`](https://github.com/frontity/frontity/blob/dev/.github/workflows/comment-run.yml) | [Executes any script](https://github.com/marketplace/actions/comment-run-actions) in a GitHub issue comment | Whenever an issue is created or edited
 deploy production | [`deploy-production.yml`](https://github.com/frontity/frontity/blob/dev/.github/workflows/deploy-production.yml) | Allows to [execute any script in a GitHub issue](https://github.com/marketplace/actions/comment-run-actions) comment | Whenever an issue is created or edited
 e2e browserstack (dev) | [`e2e-bs-dev.yml`](https://github.com/frontity/frontity/blob/dev/.github/workflows/e2e-bs-dev.yml) | Executes E2E tests in the [BrowserStack](https://browserstack.com/) device cloud. | Whenever a commit is pushed to `dev` branch
 e2e browserstack | [`e2e-bs-pr.yml`](https://github.com/frontity/frontity/blob/dev/.github/workflows/e2e-bs-pr.yml) | Executes E2E tests in the [BrowserStack](https://browserstack.com/) device cloud. | Whenever a PR is opened or updated
