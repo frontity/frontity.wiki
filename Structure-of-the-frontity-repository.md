@@ -112,8 +112,3 @@ That's why the projects under this `projects` folder is a good way to test the p
 | [`/projects/mars-theme-ts`](https://github.com/frontity/frontity/tree/dev/projects/mars-theme-ts) | A simple Frontity project using mars-theme and a TypeScript frontity settings for testing purposes |
 | [`/projects/mars-theme`](https://github.com/frontity/frontity/tree/dev/projects/mars-theme) | A simple Frontity project using mars-theme for testing purposes |
 | [`/projects/twentytwenty-theme`](https://github.com/frontity/frontity/tree/dev/projects/twentytwenty-theme) | A simple Frontity project using twentytwenty-theme for testing purposes |
-<<<<<<< HEAD:Structure-of-the-frontity-repository.md
-=======
-
-
->>>>>>> 83c16eae387ea733cecdf54eeced046e814b5ccd:Repository-Structure.md
