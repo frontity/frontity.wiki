@@ -1,6 +1,6 @@
 ## Frontity repository as a Monorepo Multipackage
 
-The [official repository of Frontity](https://github.com/frontity/frontity) is a monorepo multipackage managed by [`lerna`](https://github.com/lerna/lerna/tree/main). This means it contains several NPM packages that can be published individually but managed as a group
+The [official repository of Frontity](https://github.com/frontity/frontity) is a monorepo multipackage managed by [`lerna`](https://github.com/lerna/lerna). This means it contains several NPM packages that can be published individually but managed as a group
 
 `lerna` allows you to apply several commands to the packages in the repo. The most interesting one is [`bootstrap`](https://github.com/lerna/lerna/tree/main/commands/bootstrap#readme) which installs all of their dependencies and links any cross-dependencies.
 
