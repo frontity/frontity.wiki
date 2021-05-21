@@ -95,12 +95,15 @@ These tests run WP and MySQL from dockerized containers so you'll need to have [
 
 The main tool used for E2E tests is [Cypress](https://www.cypress.io/) which cover the Frontity testing in certain browsers using [BrowserStack](https://www.browserstack.com/). In order to ensure that the framework works in older browsers as well, we replicate most of them in [Selenium](https://www.selenium.dev/).
 
+These tests are implemented under the [`e2e`](https://github.com/frontity/frontity/tree/dev/e2e) folder
+
+
 More detailed information about these E2E tests is available at: https://github.com/frontity/frontity/tree/dev/e2e
 
 ## CLI End-To-End Tests
 
 These tests check the full lifecycle of the [Frontity CLI](https://api.frontity.org/frontity-cli) commands in isolated environments. They can be run locally and on GitHub Actions.
 
-They're available in the [`cli-e2e`](https://github.com/frontity/frontity/tree/dev/packages/frontity/cli-e2e)
+They're implemented inside the [core package that is in charge of CLI](https://api.frontity.org/frontity-packages/core-package/frontity), under the [`packages/frontity/cli-e2e`](https://github.com/frontity/frontity/tree/dev/packages/frontity/cli-e2e) folder
 
 More detailed information about these CLI tests is available at: https://github.com/frontity/frontity/tree/dev/packages/frontity/cli-e2e
