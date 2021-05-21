@@ -86,3 +86,21 @@ As part of the Unit Testings execution there's a coverage analysis report genera
 ```
 
 This coverage report is displayed 
+
+## UI End-To-End Tests
+
+The E2E tests allow you to run tests using a real browser. They start both a Frontity server and a WordPress server, along with a browser.
+
+These tests run WP and MySQL from dockerized containers so you'll need to have [Docker](https://www.docker.com/) installed to be able to execute them
+
+The main tool used for E2E tests is [Cypress](https://www.cypress.io/) which cover the Frontity testing in certain browsers using [BrowserStack](https://www.browserstack.com/). In order to ensure that the framework works in older browsers as well, we replicate most of them in [Selenium](https://www.selenium.dev/).
+
+More detailed information about these E2E tests is available at: https://github.com/frontity/frontity/tree/dev/e2e
+
+## CLI End-To-End Tests
+
+These tests check the full lifecycle of the [Frontity CLI](https://api.frontity.org/frontity-cli) commands in isolated environments. They can be run locally and on GitHub Actions.
+
+They're available in the [`cli-e2e`](https://github.com/frontity/frontity/tree/dev/packages/frontity/cli-e2e)
+
+More detailed information about these CLI tests is available at: https://github.com/frontity/frontity/tree/dev/packages/frontity/cli-e2e
