@@ -1,4 +1,4 @@
-The [official repository of Frontity](https://github.com/frontity/frontity) is a monorepo multipackage (managed with [`lerna`](https://github.com/lerna/lerna)). This means it contains several NPM packages that can be published individually but managed as a group.
+The [official repository of Frontity](https://github.com/frontity/frontity) is a monorepo (managed with [`lerna`](https://github.com/lerna/lerna)). This means it contains several NPM packages that can be published individually but managed as a group.
 
 ```
 ├── packages
@@ -101,9 +101,9 @@ Those _packages with features that are most practical for Frontity projects_ are
 
 ## The `projects` folder
 
-The [official repository of Frontity](https://github.com/frontity/frontity) is a monorepo multipackage managed by [lerna](https://github.com/lerna/lerna).
+The [official repository of Frontity](https://github.com/frontity/frontity) is a monorepo managed by [lerna](https://github.com/lerna/lerna).
 
-[The bootstrapping process of this monorepo multipackage](https://github.com/frontity/frontity/wiki/Monorepo-Multipackage#bootstrapping-the-monorepo-multipackage) allows you to install the dependencies the packages and projects in the repo and symlink these packages that are dependencies of each other.
+[The bootstrapping process of this monorepo](https://github.com/frontity/frontity/wiki/Monorepo#bootstrapping-the-monorepo) allows you to install the dependencies the packages and projects in the repo and symlink these packages that are dependencies of each other.
 
 That's why the projects under the `projects` folder are a good way to test the packages of the repo (local changes in any of the packages used by these projects will be reflected in them). 
 

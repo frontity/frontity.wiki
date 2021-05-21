@@ -6,7 +6,7 @@ Tests are an important part of the Frontity project. There are two types of test
 
 ## Unit Tests
 
-Unit Tests are included in every package under the `__tests__` folder. Because of being a Monorepo Multipackage you can launch ALL the tests of ALL the packages just by executing `npm test` from the root of the project
+Unit Tests are included in every package under the `__tests__` folder. Because of being a Monorepo you can launch ALL the tests of ALL the packages just by executing `npm test` from the root of the project
 
 ```
 > pwd

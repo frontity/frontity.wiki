@@ -1,14 +1,14 @@
-## Frontity repository as a Monorepo Multipackage
+## Frontity repository as a Monorepo
 
-The [official repository of Frontity](https://github.com/frontity/frontity) is a monorepo multipackage managed by [`lerna`](https://github.com/lerna/lerna). This means it contains several NPM packages that can be published individually but are managed as a group.
+The [official repository of Frontity](https://github.com/frontity/frontity) **is a monorepo** (also called monorepo multipackage or monorepository) managed by [`lerna`](https://github.com/lerna/lerna). This means it contains several NPM packages that can be published individually but are managed as a group.
 
 `lerna` allows you to apply several commands to the packages in the repo. The most interesting one is [`bootstrap`](https://github.com/lerna/lerna/tree/main/commands/bootstrap#readme) which installs all of their dependencies and links any cross-dependencies.
 
 This `lerna bootstrap` command is executed when the command `npm install` is executed from the root.
 
-### Bootstrapping the Monorepo Multipackage
+### Bootstrapping the Monorepo
 
-Doing `npm install` from the root of the project  installs the dependencies defined at [`package.json`](https://github.com/frontity/frontity/blob/dev/package.json). But it also **bootstraps the Monorepo Multipackage**, which does (among other things):
+Doing `npm install` from the root of the project  installs the dependencies defined at [`package.json`](https://github.com/frontity/frontity/blob/dev/package.json). But it also **bootstraps the Monorepo **, which does (among other things):
 
 - `npm install` all dependencies of each package defined at [`lerna.json`](https://github.com/frontity/frontity/blob/dev/lerna.json) (`packages` folder, `projects` folder, ...).
 - Symlink together all `lerna` `packages` that are dependencies of each other.

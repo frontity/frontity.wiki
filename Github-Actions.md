@@ -13,7 +13,6 @@ In Frontity, there are Github Actions triggered mostly when:
 [![](https://frontity.org/wp-content/uploads/2021/05/GitHub-Actions.diagram.png)](https://excalidraw.com/#json=5063205269274624,0_pq8skO5I2TJqqCO9g00A)
 
 
-
 In this repository, the following Github Actions are defined in the folder `.github/workflows`:
 
 | Name                         | File                                                                                                             | What it does                                                                                                                                               | When is trigerred                           |
