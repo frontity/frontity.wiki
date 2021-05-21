@@ -98,7 +98,7 @@ The main tool used for E2E tests is [Cypress](https://www.cypress.io/) which cov
 These tests are implemented under the [`e2e`](https://github.com/frontity/frontity/tree/dev/e2e) folder
 
 
-More detailed information about these E2E tests is available at: https://github.com/frontity/frontity/tree/dev/e2e
+More detailed information about these E2E tests is available at: https://github.com/frontity/frontity/tree/dev/e2e/README.md
 
 ## CLI End-To-End Tests
 
@@ -106,4 +106,4 @@ These tests check the full lifecycle of the [Frontity CLI](https://api.frontity.
 
 They're implemented inside the [core package that is in charge of CLI](https://api.frontity.org/frontity-packages/core-package/frontity), under the [`packages/frontity/cli-e2e`](https://github.com/frontity/frontity/tree/dev/packages/frontity/cli-e2e) folder
 
-More detailed information about these CLI tests is available at: https://github.com/frontity/frontity/tree/dev/packages/frontity/cli-e2e
+More detailed information about these CLI tests is available at: https://github.com/frontity/frontity/tree/dev/packages/frontity/cli-e2e/README.md
