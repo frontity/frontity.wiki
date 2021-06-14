@@ -99,6 +99,8 @@ Those _packages with features that are most practical for Frontity projects_ are
 -  ![](https://img.shields.io/badge/COLLECTION-F4E285.svg) for [Collection packages](https://api.frontity.org/frontity-packages/collections-packages)
 -  ![](https://img.shields.io/badge/CORE-black.svg) for [Core packages](https://api.frontity.org/frontity-packages/core-package)
 
+> In this [video](https://www.youtube.com/watch?v=cM5qPYGbMwE&t=1504s) you can learn more about the purpose of these Frontity Packages in the `frontity` repository 
+
 ## The `projects` folder
 
 The [official repository of Frontity](https://github.com/frontity/frontity) is a monorepo managed by [lerna](https://github.com/lerna/lerna).
